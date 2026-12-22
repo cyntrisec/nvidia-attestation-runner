@@ -4,25 +4,9 @@
 NVIDIA GPU attestation evidence. It is not an NVIDIA project and does not
 implement a native NVIDIA verifier.
 
-## Supported Versions
+If you find a security problem, please report it privately, not in a public issue: use GitHub's private vulnerability reporting in this repository or write to contact@cyntrisec.com. Please allow reasonable time before publishing details.
 
-No production-stable versions are currently supported. The `main` branch is the
-only supported development target.
-
-## Reporting Vulnerabilities
-
-Please do not open a public issue for security vulnerabilities.
-
-Report vulnerabilities through GitHub Security Advisories for this repository,
-or contact the maintainer privately through GitHub.
-
-Include:
-
-- affected commit or version;
-- description of the issue;
-- steps to reproduce or a minimal proof of concept;
-- expected impact on evidence collection, evidence parsing, policy evaluation,
-  or evidence-hash binding.
+This code is provided as is. Reports are read when time allows. We do not promise a reply, a fix, a deadline, a CVE or a reward. Only the latest version is considered.
 
 ## Design Boundary
 
